@@ -5,13 +5,14 @@
 
 
 <div>
-  <a href="https://github.com/rafaelgsilveira">
-  <img height="180em" src="https://www.svgrepo.com/show/452130/vue.svg&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rafaelgsilveira&layout=compact&langs_count=7&theme=algolia"/>
+  <img src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white" height="22" alt="WordPress" />
+  <img src="https://img.shields.io/badge/Elementor-92003B?style=for-the-badge&logo=elementor&logoColor=white" height="22" alt="Elementor" />
+  <img src="https://img.shields.io/badge/Vue.js-42B883?style=for-the-badge&logo=vuedotjs&logoColor=white" height="22" alt="Vue.js" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" height="22" alt="Tailwind CSS" />
+</div>
    
    ![Snake animation](https://github.com/rafaelgsilveira/rafaelgsilveira/blob/output/github-contribution-grid-snake.svg)
     
-</div>
 
   
   
