@@ -5,10 +5,16 @@
 
 
 <div>
-  <img src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white" height="22" alt="WordPress" />
-  <img src="https://img.shields.io/badge/Elementor-92003B?style=for-the-badge&logo=elementor&logoColor=white" height="22" alt="Elementor" />
-  <img src="https://img.shields.io/badge/Vue.js-42B883?style=for-the-badge&logo=vuedotjs&logoColor=white" height="22" alt="Vue.js" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" height="22" alt="Tailwind CSS" />
+  <img src="https://cdn.simpleicons.org/wordpress?viewbox=auto" height="26" alt="WordPress" title="WordPress" />
+  &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/elementor?viewbox=auto" height="26" alt="Elementor" title="Elementor" />
+  &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/vuedotjs?viewbox=auto" height="26" alt="Vue.js" title="Vue.js" />
+  &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/tailwindcss?viewbox=auto" height="26" alt="Tailwind CSS" title="Tailwind CSS" />
+  &nbsp;&nbsp;
+  <!-- Escolha um dos ícones genéricos de IA abaixo: -->
+  <img src="https://api.iconify.design/lucide:sparkles.svg?color=%238b5cf6" height="26" alt="IA" title="Inteligência Artificial" />
 </div>
    
    ![Snake animation](https://github.com/rafaelgsilveira/rafaelgsilveira/blob/output/github-contribution-grid-snake.svg)
